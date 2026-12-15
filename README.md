@@ -1,268 +1,172 @@
-# Om Malusare
+# 👋 Hi, I'm Om Malusare!
 
-### MCA Student at IMCC | Software & Full-Stack Developer | Technology Enthusiast
+\<h3 align="center">   MCA Student | Full-Stack Developer | Software Development Enthusiast \</h3>
 
-Welcome to my GitHub profile.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=MCA+Student+at+IMCC%2C+Pune;Python+%7C+Flask+%7C+Django+Developer;Full-Stack+Development+Enthusiast;Always+Learning+New+Technologies;Building+Real-World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=MCA+Student+at+IMCC%2C+Pune;Python+%7C+Flask+%7C+Django+Developer;Full-Stack+Development+Enthusiast;Always+Learning+New+Technologies;Building+Real-World+Projects)" alt="Typing SVG" /> \</p>
 
-I am **Om Malusare**, currently pursuing a **Master of Computer Applications (MCA) at IMCC, Pune**, after completing my **BBA(CA)**. I have a strong interest in software development, web technologies, backend development, databases, and building practical applications.
-
-My academic journey has helped me develop a combination of **business understanding and technical knowledge**, which I aim to apply while developing real-world software solutions.
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/> \</p>
 
 ---
 
-## About Me
+## 🚀 About Me
 
-* 🎓 Pursuing **MCA at IMCC, Pune**
-* 🎓 Completed **BBA(CA) – Bachelor of Business Administration (Computer Application)**
-* 💻 Interested in **Software Development & Full-Stack Development**
-* 🌐 Interested in developing modern and responsive web applications
-* 🐍 Experienced with Python-based development using **Flask and Django**
-* ⚛️ Learning and developing applications using **ReactJS**
-* 🗄️ Interested in **Database Management and SQL**
-* 🔧 Familiar with **Git and GitHub**
-* 🧠 Interested in problem-solving and learning new technologies
-* 🚀 Focused on developing practical, real-world projects
-* 🤝 Open to collaboration and opportunities to learn and grow
+🎓 Currently pursuing **Master of Computer Applications (MCA) at IMCC, Pune**.
 
----
+💻 Completed **BBA(CA)** with a foundation in business and computer applications.
 
-## Education
+🌱 Interested in building modern, responsive, and scalable applications.
 
-### Master of Computer Applications (MCA)
+🐍 Working with Python, Flask, and Django for backend development.
 
-**IMCC – Institute of Management and Career Courses**
-Pune, Maharashtra
-*Currently Pursuing*
+⚛️ Exploring ReactJS and modern frontend technologies.
 
-### Bachelor of Business Administration (Computer Application)
+🗄️ Interested in database management, SQL, and backend architecture.
 
-**BBA(CA)**
-*Completed*
+🧠 Passionate about problem-solving, Data Structures, and Algorithms.
+
+🎯 My goal is to become a skilled Software Engineer and build impactful real-world solutions.
+
+🤝 Open to collaboration, internships, and learning opportunities.
 
 ---
 
-## Technical Skills
+## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+### 💻 Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square\&logo=c%2B%2B\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,php&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,php\&theme=dark)" />
+\</p>
 
-### Frontend Development
+### 🌐 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react&theme=dark](https://skillicons.dev/icons?i=html,css,javascript,react\&theme=dark)" />
+\</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square\&logo=flask\&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,flask,django&theme=dark](https://skillicons.dev/icons?i=python,flask,django\&theme=dark)" />
+\</p>
 
-### Database & Development Tools
+### 🗄️ Database & Tools
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode\&theme=dark)" /> \</p>
 
 ---
 
-## Core Computer Science Knowledge
+## 📚 Core Computer Science Knowledge
 
-My academic background includes knowledge of:
+\<p align="center">   \<img src="[https://img.shields.io/badge/OOP-Programming-blue?style=for-the-badge](https://img.shields.io/badge/OOP-Programming-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/DSA-Problem%20Solving-green?style=for-the-badge](https://img.shields.io/badge/DSA-Problem%20Solving-green?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/DBMS-Database-orange?style=for-the-badge](https://img.shields.io/badge/DBMS-Database-orange?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/SQL-Queries-blue?style=for-the-badge](https://img.shields.io/badge/SQL-Queries-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/SDLC-Software%20Engineering-purple?style=for-the-badge](https://img.shields.io/badge/SDLC-Software%20Engineering-purple?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/REST-API-red?style=for-the-badge](https://img.shields.io/badge/REST-API-red?style=for-the-badge)"/> \</p>
 
-* Object-Oriented Programming (OOP)
-* Data Structures & Algorithms
-* Database Management Systems (DBMS)
-* SQL & Relational Databases
-* Software Development Life Cycle (SDLC)
-* System Analysis & Design
-* Web Development
-* API Development
-* Computer Networks
-* Operating Systems
-* Software Engineering
-* UML & System Modeling
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
+- System Analysis & Design
+- API Development
+- UML & System Modeling
 
 ---
 
-## Development Areas
-
-### Full-Stack Development
-
-Interested in developing complete web applications covering:
-
-**Frontend → Backend → Database → API**
-
-Currently exploring modern approaches to building scalable and maintainable applications using ReactJS, Python, Flask, Django, and SQL.
-
-### Backend Development
-
-Interested in:
-
-* REST APIs
-* Server-side application development
-* Database integration
-* Authentication & authorization
-* CRUD applications
-* Backend architecture
-
-### Database Development
-
-Working with:
-
-* SQL
-* Relational databases
-* Database design
-* CRUD operations
-* Joins
-* Normalization
-* Database-driven applications
-
----
-
-## Projects
+## 💼 Featured Projects
 
 ### 🌾 AgroFact – Agro Tourism Platform
 
-A web-based **Agro Tourism platform** designed to showcase agro-tourism experiences, facilities, products, bookings, and services.
+A web-based agro-tourism platform designed to showcase agricultural tourism experiences, facilities, products, and services.
 
-**Key Features:**
+**Features:**
 
-* Agro tourism information
-* Facilities section
-* Product showcase
-* Product ordering
-* Shopping cart functionality
-* Booking system
-* User authentication
-* Responsive web interface
+- 🌱 Agro-tourism information
+- 🏡 Facilities and services showcase
+- 🛒 Product ordering and shopping cart
+- 📅 Booking functionality
+- 🔐 User authentication
+- 📱 Responsive user interface
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** HTML | CSS | JavaScript
+
+---
+
+### 🏠 Sahavas – Roommate Finder Platform
+
+A full-stack shared accommodation platform connecting room seekers and room owners directly.
+
+**Features:**
+
+- 👤 User registration and profile management
+- 🏠 Room listings and amenities
+- 🔍 Advanced search and filtering
+- 🤝 Lifestyle compatibility matching
+- 📩 Interest requests and communication
+- ⭐ Reviews and ratings
+- 🛡️ Admin management
+
+**Technologies:** Python | Flask | HTML | CSS | JavaScript | MySQL
 
 ---
 
 ### 🛒 E-Commerce Web Applications
 
-Developing web applications with features such as:
+Developing web applications with a focus on product management and online shopping functionality.
 
-* Product listings
-* Product details
-* Shopping cart
-* Quantity management
-* Order summary
-* Dynamic product handling
-* Local storage-based cart functionality
+**Features:**
 
-**Technologies:** HTML, CSS, JavaScript
+- Product listing and management
+- Shopping cart
+- User authentication
+- Database integration
+- Responsive interface
 
----
-
-### 🐍 Python Web Applications
-
-Exploring backend and full-stack application development using:
-
-* Python
-* Flask
-* Django
-* SQL
-* REST APIs
+**Technologies:** HTML | CSS | JavaScript | Python | SQL
 
 ---
 
-## Currently Learning
+## 📊 GitHub Statistics
 
-As part of my MCA journey, I am continuously expanding my technical knowledge.
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
 
-Currently focusing on:
-
-* ⚛️ ReactJS
-* 🐍 Advanced Python
-* 🌐 Full-Stack Web Development
-* 🔧 Flask & Django
-* 🗄️ Advanced SQL & Database Design
-* 🧩 Data Structures & Algorithms
-* 🏗️ Software Architecture
-* 🔐 Web Application Security
-* 🔌 REST API Development
-* ☁️ Cloud & Deployment Technologies
+\<p align="center">   \<img width="80%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## What I Like Building
+## 🐍 Contribution Graph
 
-I enjoy working on projects involving:
-
-* Web Applications
-* Full-Stack Applications
-* E-Commerce Platforms
-* Database-Driven Systems
-* REST APIs
-* Python Applications
-* Automation Projects
-* Academic & Real-World Projects
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME\&theme=tokyo-night\&hide_border=true)" width="100%"/>
+\</p>
 
 ---
 
-## Development Philosophy
+## 🎓 Education
 
-I believe in learning through implementation.
-
-> **Learn the concept → Build the project → Solve problems → Improve the solution**
-
-I focus on understanding how technologies work and applying them to practical projects rather than learning technologies only theoretically.
-
----
-
-## Career Interests
-
-I am interested in opportunities related to:
-
-* Software Development
-* Full-Stack Development
-* Backend Development
-* Python Development
-* Web Development
-* Application Development
-
-My long-term goal is to become a **skilled software developer capable of designing, developing, and maintaining reliable real-world applications.**
+| Qualification                   | Institute  | Status    |
+| ------------------------------- | ---------- | --------- |
+| Master of Computer Applications | IMCC, Pune | Pursuing  |
+| BBA (Computer Applications)     | —          | Completed |
 
 ---
 
-## GitHub Goals
+## 🌐 Connect With Me
 
-Through GitHub, I aim to:
-
-* 📌 Build and maintain meaningful projects
-* 📚 Document my learning journey
-* 🔨 Practice software development
-* 🧠 Improve problem-solving skills
-* 🤝 Collaborate with other developers
-* 📈 Track my progress throughout my MCA journey
-* 🚀 Build a strong professional portfolio
-
----
-
-## Let's Connect
-
-I am always interested in connecting with developers, students, and technology enthusiasts.
-
-I'm open to:
-
-**Collaboration • Projects • Internships • Learning Opportunities**
+\<p align="center">
+&#x20; \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## GitHub Activity
+\<h3 align="center">
+&#x20; 💡 "Adapt • Evolve • Conquer"
+\</h3>
 
-> Building projects, learning new technologies, and improving one commit at a time.
-
----
-
-### Code. Learn. Build. Evolve.
-
-**Thanks for visiting my GitHub profile.**
+\<p align="center">
+&#x20; \<i>Learning every day. Building something better every day. 🚀\</i>
+\</p>
