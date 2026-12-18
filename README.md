@@ -1,10 +1,14 @@
 # 👋 Hi, I'm Om Malusare!
 
-\<h3 align="center">💻 MCA Student | Full-Stack Developer | Software Development Enthusiast\</h3>
+<h3 align="center">💻 MCA Student | Full-Stack Developer | Software Development Enthusiast\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;MCA+Student+at+IMCC%2C+Pune;Python+%7C+Flask+%7C+Django+Developer;Full-Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer;Building+Real-World+Projects;Adapt+%E2%80%A2+Evolve+%E2%80%A2+Conquer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+GitHub+Profile!;MCA+Student+at+IMCC%2C+Pune;Python+%7C+Flask+%7C+Django+Developer;Full-Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer;Building+Real-World+Projects;Adapt+%E2%80%A2+Evolve+%E2%80%A2+Conquer)" alt="Animated Typing"/> \</p>
+<p align="center">   
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;MCA+Student+at+IMCC%2C+Pune;Python+%7C+Flask+%7C+Django+Developer;Full-Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer;Building+Real-World+Projects;Adapt+%E2%80%A2+Evolve+%E2%80%A2+Conquer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+GitHub+Profile!;MCA+Student+at+IMCC%2C+Pune;Python+%7C+Flask+%7C+Django+Developer;Full-Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer;Building+Real-World+Projects;Adapt+%E2%80%A2+Evolve+%E2%80%A2+Conquer)" alt="Animated Typing"/> 
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/> \</p>
+<p align="center"> 
+  <img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/> 
+</p>
 
 ---
 
@@ -26,25 +30,17 @@
 
 ### 💻 Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,php&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,php\&theme=dark)" />
-\</p>
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 
-### 🌐 Frontend Development
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react&theme=dark](https://skillicons.dev/icons?i=html,css,javascript,react\&theme=dark)" /> \</p>
-
-### ⚙️ Backend Development
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask,django&theme=dark](https://skillicons.dev/icons?i=flask,django\&theme=dark)" />
-\</p>
 
 ### 🗄️ Database & Developer Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode\&theme=dark)" />
-\</p>
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+
+### 🗄️ Python Libraries
+
+ ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 
 ---
 
